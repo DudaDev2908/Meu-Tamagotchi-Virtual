@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardião Cósmico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="cosmic-shell">
+        <header>
+            <h2>Guardião Cósmico</h2>
+        </header>
+        <section class="avatar-zone">
+            <span id="guardian-aura" class="guardian-aura">🌌</span>
+            <span id="guardian-avatar" class="guardian-avatar">🪐</span>
+            <span id="guardian-title" class="guardian-title">Semente Estelar</span>
+        </section>
+        <section class="metrics-board">
+            <div class="metric"><span class="metric-icon">🧃</span> Nutrição: <span id="metric-nutrition" class="metric-value">100</span></div>
+            <div class="metric"><span class="metric-icon">🎉</span> Ânimo: <span id="metric-mood" class="metric-value">100</span></div>
+            <div class="metric"><span class="metric-icon">🔋</span> Vigor: <span id="metric-vigor" class="metric-value">100</span></div>
+            <div class="metric"><span class="metric-icon">💧</span> Pureza: <span id="metric-purity" class="metric-value">100</span></div>
+            <div class="metric"><span class="metric-icon">⏳</span> Ciclo: <span id="metric-cycle" class="metric-value">0</span></div>
+            <div class="metric"><span class="metric-icon">🩺</span> Integridade: <span id="metric-integrity" class="metric-value">100</span></div>
+        </section>
+        <section class="interaction-panel">
+            <button id="btn-feed" class="interact-btn">🧃 Nutrir</button>
+            <button id="btn-entertain" class="interact-btn">🎲 Entreter</button>
+            <button id="btn-rest" class="interact-btn">🛌 Repousar</button>
+            <button id="btn-purify" class="interact-btn">💧 Purificar</button>
+        </section>
+        <section class="system-panel">
+            <button id="btn-save" class="system-btn">Gravar Cosmos</button>
+            <button id="btn-load" class="system-btn">Restaurar Cosmos</button>
+            <button id="btn-reset" class="system-btn danger">Reiniciar Guardião</button>
+        </section>
+        <div id="cosmic-modal" class="cosmic-modal">
+            <div class="cosmic-modal-content">
+                <span id="cosmic-message"></span>
+                <button id="btn-close-modal" class="interact-btn">Fechar</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
